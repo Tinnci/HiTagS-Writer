@@ -232,7 +232,7 @@ HiTagS Writer/
 
 ## License
 
-MIT License
+[MIT + No Capture License (MITNC-1.1)](LICENSE)
 
 ## Author
 
